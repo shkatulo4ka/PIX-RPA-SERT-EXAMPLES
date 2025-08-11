@@ -1,0 +1,301 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RobotizationProject xmlns:i="http://www.w3.org/2001/XMLSchema-instance" z:Id="i1" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/" xmlns="http://schemas.datacontract.org/2004/07/BR.Logic">
+  <Description></Description>
+  <Files>
+    <ProjectFileItem z:Id="i2">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>true</IsMain>
+      <Path>main.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i3">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 01 (исходные файлы)\Студенты.xlsx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i4">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>01 - Students Marks.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i5">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>02 - Google Form.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i6">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 02 (исходные файлы)\Заполнение формы (исходный файл).pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i7">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>03 - Calc.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i8">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>04 - top10platform.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i9">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 04 (исходные файлы)\Лидер.docx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i10">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 04 (исходные файлы)\Рейтинг.xlsx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i11">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 04 (исходные файлы)\Лидер — копия.odt</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i12">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>05-NameAge.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i13">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>06-Folder.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i14">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>07-OCR.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i15">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 07 (исходные файлы)\ocr.PNG</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i16">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>08-Oranges.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i17">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 08 (исходные файлы)\Склад.xlsx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i18">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>09-AcademyPix.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i19">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>10-Breeds.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i20">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 10 (исходные файлы)\Breeds\Afador.docx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i21">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>11 - NumList.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i22">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>12 - JSON Parse.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i23">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>13 - PIX_Search.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i24">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>14 - barcode&amp;QR.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i25">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 14 (исходные файлы)\CODE.PNG</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i26">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 14 (исходные файлы)\QR.PNG</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i27">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>15 - filling_excel.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i28">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 15 (исходные файлы)\test.xlsx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i29">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>16-parse_txt.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i30">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 16 (исходные файлы)\test.txt</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i31">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>17-try_catch.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i32">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>18-шаблон.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i33">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 18 (исходные файлы)\Значения.xlsx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i34">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 18 (исходные файлы)\Шаблон.docx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i35">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>19-Анализ.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i36">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 19 (исходные файлы)\Анализ\Задача 2A.docx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i37">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 19 (исходные файлы)\Анализ\Задача 2B.docx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i38">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 19 (исходные файлы)\Анализ\Задача 2C.docx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i39">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 19 (исходные файлы)\Анализ\Задача 2D.docx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i40">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 19 (исходные файлы)\Анализ\Задача 2E.docx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i41">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>20-ParceXML.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i42">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 20 (исходные файлы)\xml.txt</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i43">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>21-json.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i44">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 21 (исходные файлы)\json.txt</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i45">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>22-trim.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i46">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>23-excel.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i47">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 23 (исходные файлы)\Значения.xlsx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i48">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>23-delete row.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i49">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>24-list.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i50">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>25-rectangle.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i51">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>01-new.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i52">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Исходные файлы для практических заданий PIX RPA\Задание 02 (исходные файлы)\Заполнение формы (исходный файл) — копия.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i53">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Новый скрипт.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i54">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>nuget.config</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i55">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>packages.config</Path>
+    </ProjectFileItem>
+  </Files>
+  <MasterUploadId i:nil="true" />
+  <Name>Сертификация Примеры</Name>
+  <PlatformVersion xmlns:d2p1="http://schemas.datacontract.org/2004/07/System">
+    <d2p1:_Build>0</d2p1:_Build>
+    <d2p1:_Major>3</d2p1:_Major>
+    <d2p1:_Minor>0</d2p1:_Minor>
+    <d2p1:_Revision>1</d2p1:_Revision>
+  </PlatformVersion>
+  <ProjectMaterUploadIds />
+  <ProjectNamespaces xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+    <d2p1:string>System</d2p1:string>
+    <d2p1:string>System.IO</d2p1:string>
+    <d2p1:string>System.Collections.Generic</d2p1:string>
+    <d2p1:string>System.Linq</d2p1:string>
+    <d2p1:string>System.Data</d2p1:string>
+    <d2p1:string>System.Xml.Linq</d2p1:string>
+    <d2p1:string>System.Drawing</d2p1:string>
+    <d2p1:string>System.Text.RegularExpressions</d2p1:string>
+  </ProjectNamespaces>
+  <Version xmlns:d2p1="http://schemas.datacontract.org/2004/07/System">
+    <d2p1:_Build>-1</d2p1:_Build>
+    <d2p1:_Major>1</d2p1:_Major>
+    <d2p1:_Minor>0</d2p1:_Minor>
+    <d2p1:_Revision>-1</d2p1:_Revision>
+  </Version>
+</RobotizationProject>
